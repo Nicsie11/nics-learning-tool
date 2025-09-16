@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aesthetic Learning Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+   
+    <div id="welcome-screen">
+      <div class="profile-section">
+        <img src="Images/nics.jpg" alt="Nicole Pengco" class="profile-pic">
+        
+      </div>
+      <h1>Hi, Welcome!🌸</h1></h1>
+      <p>Please enter your details</p>
+      <form id="user-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="number" id="age" placeholder="Your Age" required>
+        <input type="text" id="course" placeholder="Your Course" required>
+        <input type="text" id="skills" placeholder="What are you good at?" required>
+        <button type="submit">Continue</button>
+      </form>
+    </div>
+
+  
+    <div id="intro-screen" class="hidden">
+      <h2 id="greeting"></h2>
+      <p class="ready">ARE YOU READY? </p>
+      <button id="start-quiz">Yes, Let's Go!</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+      <h2>Quick Quiz</h2>
+      <p class="question" id="question">Loading question...</p>
+      <div class="options" id="options"></div>
+      <p class="feedback" id="feedback"></p>
+    </div>
+
+   
+    <div id="feedback-screen" class="hidden">
+      <h2>You finished the quiz!</h2>
+      <p>We’d love to hear your thoughts 💭</p>
+      <textarea id="thoughts" placeholder="Write your feedback here..."></textarea>
+      <button id="submit-thoughts">Submit</button>
+      <p id="thankyou" class="hidden">Thank you for your feedback! 🌸</p>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
